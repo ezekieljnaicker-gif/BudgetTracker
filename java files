@@ -1,1 +1,5 @@
 app/src/main/java/com/example/budgettracker/Expense.java
+app/src/main/java/com/example/budgettracker/DatabaseHelper.java
+app/src/main/java/com/example/budgettracker/MainActivity.java
+app/src/main/java/com/example/budgettracker/AddExpenseActivity.java
+app/src/main/java/com/example/budgettracker/ExpensesAdapter.java
